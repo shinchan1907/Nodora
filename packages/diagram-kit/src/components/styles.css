@@ -11,6 +11,11 @@
     font-weight: 600;
     transition: transform 0.2s;
     box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    color: inherit !important;
+}
+
+.nodora-label {
+    color: inherit !important;
 }
 
 .nodora-start,

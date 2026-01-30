@@ -6,10 +6,10 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm run dev -w nodora-studio",
-    "build": "npm run build -w nodora-studio",
-    "lint": "npm run lint -w nodora-studio",
-    "test": "npm run test -w @nodora/diagram-kit",
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
     "format": "prettier --write \"**/*.{ts,tsx,md}\""
   },
   "devDependencies": {
@@ -17,5 +17,5 @@
     "prettier": "^3.0.0",
     "typescript": "^5.0.0"
   },
-  "packageManager": "pnpm@8.0.0"
+  "packageManager": "npm@10.0.0"
 }

@@ -67,16 +67,16 @@ export function parseDsl(dsl: string): Diagram {
 
             const node: any = { id, label, parentId: currentGroup || undefined };
 
-            // Parse attributes
-            const attrs = line.split(" ").slice(2);
-            attrs.forEach(attr => {
-                if (attr.includes("=")) {
-                    const [key, val] = attr.split("=");
-                    if (key === "type") node.type = val;
-                    if (key === "bg") (node.style || (node.style = {})).bg = val;
-                    if (key === "color") (node.style || (node.style = {})).color = val;
-                }
-            });
+            // Parse attributes using regex to avoid issues with spaces in labels
+            const attrMatches = line.matchAll(/(\w+)=([^"\s]+|"[^"]*")/g);
+            for (const match of attrMatches) {
+                const key = match[1];
+                let val = match[2].replace(/"/g, ""); // Remove quotes if present
+
+                if (key === "type") node.type = val;
+                if (key === "bg") (node.style || (node.style = {})).bg = val;
+                if (key === "color") (node.style || (node.style = {})).color = val;
+            }
 
             diagram.nodes.push(node);
             continue;
