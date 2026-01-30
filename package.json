@@ -1,0 +1,21 @@
+{
+  "name": "nodora-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w nodora-studio",
+    "build": "npm run build -w nodora-studio",
+    "lint": "npm run lint -w nodora-studio",
+    "test": "npm run test -w @nodora/diagram-kit",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@8.0.0"
+}

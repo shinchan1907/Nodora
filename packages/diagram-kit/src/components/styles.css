@@ -1,0 +1,64 @@
+/* Main Node Container (applied by React Flow) */
+.nodora-default,
+.nodora-process,
+.nodora-start,
+.nodora-end,
+.nodora-decision,
+.nodora-database {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.nodora-start,
+.nodora-end {
+    border-radius: 50px !important;
+}
+
+.nodora-decision {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.nodora-group {
+    background: rgba(248, 250, 252, 0.4) !important;
+    border: 2px dashed #cbd5e1 !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+}
+
+.nodora-group:hover {
+    background: rgba(248, 250, 252, 0.6) !important;
+}
+
+.react-flow__handle {
+    width: 6px !important;
+    height: 6px !important;
+    background: #666 !important;
+    border: 1px solid white !important;
+}
+
+/* Edge Labels */
+.react-flow__edge-text {
+    font-size: 11px !important;
+    font-weight: 700 !important;
+}
+
+.react-flow__edge-textbg {
+    fill-opacity: 0.9 !important;
+    rx: 4;
+}
+
+/* Export Mode Cleanup */
+.export-mode .react-flow__controls,
+.export-mode .react-flow__panel,
+.export-mode .react-flow__attribution,
+.export-mode .react-flow__minimap {
+    display: none !important;
+}
+
+.export-mode ::-webkit-scrollbar {
+    display: none !important;
+}

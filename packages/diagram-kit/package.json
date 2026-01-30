@@ -1,0 +1,28 @@
+{
+    "name": "@nodora/diagram-kit",
+    "version": "1.0.0",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "test": "vitest run"
+    },
+    "dependencies": {
+        "@nodora/theme": "*",
+        "@types/dagre": "^0.7.53",
+        "@xyflow/react": "^12.0.0",
+        "dagre": "^0.8.5",
+        "jspdf": "^4.0.0",
+        "zod": "^3.22.0"
+    },
+    "devDependencies": {
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0",
+        "typescript": "^5.0.0",
+        "vitest": "^1.0.0"
+    },
+    "peerDependencies": {
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0"
+    }
+}
