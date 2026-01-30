@@ -1,5 +1,6 @@
 {
-    "buildCommand": "npm run build",
+    "buildCommand": "npx turbo run build --filter=nodora-studio...",
     "outputDirectory": "apps/studio/.next",
-    "ignoreCommand": "git diff --quiet HEAD^ HEAD ./"
+    "framework": "nextjs",
+    "installCommand": "npm install"
 }
